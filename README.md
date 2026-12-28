@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://liga-feras.vercel.app"><img src="imagens/capa.webp" width="100%" alt="Liga Feras do Vôlei. Seja uma FERA: forme sua dupla, entre na areia e dispute o pódio."></a>
+  <a href="https://ligaferasdovolei.com.br"><img src="imagens/capa.webp" width="100%" alt="Liga Feras do Vôlei. Seja uma FERA: forme sua dupla, entre na areia e dispute o pódio."></a>
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://liga-feras.vercel.app"><strong>Conhecer o site</strong></a>
+  <a href="https://ligaferasdovolei.com.br"><strong>Conhecer o site</strong></a>
   &nbsp;·&nbsp;
   <a href="https://www.instagram.com/ligaferasdovolei">Instagram da liga</a>
 </p>
@@ -58,7 +58,7 @@ A organização tem um painel próprio, no celular e no computador, que acompanh
 
 Esta é a apresentação do projeto. **O código-fonte é privado** e não está aqui.
 
-O sistema foi criado por [Pietro](https://github.com/Pietro-August0). Para conhecer funcionando, visite o [site da liga](https://liga-feras.vercel.app).
+O sistema foi criado por [Pietro](https://github.com/Pietro-August0). Para conhecer funcionando, visite o [site da liga](https://ligaferasdovolei.com.br).
 
 **© 2026 Pietro. Todos os direitos reservados.** Os textos e as imagens não podem ser copiados, alterados nem usados em outro produto sem autorização por escrito. O nome e a marca da Liga Feras do Vôlei pertencem à liga. Veja o [aviso de direitos](DIREITOS.md).
 
